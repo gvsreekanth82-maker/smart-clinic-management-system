@@ -12,5 +12,4 @@ public interface PatientRepository extends JpaRepository<Patient, Long> {
     Optional<Patient> findByEmailOrPhone(String email, String phone);
 
     Optional<Patient> findByEmailAndPassword(String email, String password);
-
 }

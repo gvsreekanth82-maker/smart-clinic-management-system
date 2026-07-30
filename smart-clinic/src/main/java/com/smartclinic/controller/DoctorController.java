@@ -123,5 +123,25 @@ public class DoctorController {
                         .getDoctorsBySpeciality(speciality));
 
     }
+    @GetMapping("/search/{name}")
+    public ResponseEntity<List<Doctor>> searchByName(
+            @PathVariable String name){
+
+        return ResponseEntity.ok(
+                doctorService.searchByName(name)
+        );
+    }
+
+    @GetMapping("/dashboard/{doctorId}")
+    public ResponseEntity<?> getDashboard(
+            @PathVariable Long doctorId) {
+
+        Map<String,Object> dashboard = new HashMap<>();
+
+        dashboard.put("doctorId", doctorId);
+        dashboard.put("message", "Doctor dashboard data");
+
+        return ResponseEntity.ok(dashboard);
+    }
 
 }

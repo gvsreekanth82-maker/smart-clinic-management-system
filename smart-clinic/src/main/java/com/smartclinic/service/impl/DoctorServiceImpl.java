@@ -53,7 +53,7 @@ public class DoctorServiceImpl implements DoctorService {
             return new LoginResponseDTO(
                     false,
                     "Invalid credentials",
-                    null);
+                    null,null);
         }
 
 
@@ -65,7 +65,7 @@ public class DoctorServiceImpl implements DoctorService {
         return new LoginResponseDTO(
                 true,
                 "Login successful",
-                token);
+                token,doctor.getId());
     }
 
 
@@ -94,6 +94,13 @@ public class DoctorServiceImpl implements DoctorService {
         return doctorRepository
                 .findByNameContainingIgnoreCase(
                         name);
+    }
+    @Override
+    public List<Doctor> searchByName(String name){
+
+        return doctorRepository
+                .findByNameContainingIgnoreCase(name);
+
     }
 
 }

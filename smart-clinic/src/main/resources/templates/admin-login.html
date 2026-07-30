@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Smart Clinic - Admin Login</title>
+    <link rel="stylesheet" th:href="@{/css/admin.css}">
+</head>
+
+<body>
+
+<div class="admin-login-container">
+
+    <div class="admin-login-card">
+
+        <div class="admin-logo">
+            <span>🛡️</span>
+            <h1>Smart Clinic</h1>
+            <p>Administrator Portal</p>
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Email</label>
+
+            <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter admin email">
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Password</label>
+
+            <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password">
+
+        </div>
+
+
+        <button onclick="adminLogin()">
+            Login
+        </button>
+
+
+        <p id="message"></p>
+
+
+    </div>
+
+</div>
+
+
+<script src="/js/admin.js"></script>
+
+</body>
+</html>

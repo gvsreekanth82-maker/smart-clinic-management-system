@@ -14,4 +14,5 @@ public class LoginResponseDTO {
     private String message;
 
     private String token;
+    private Long id;
 }

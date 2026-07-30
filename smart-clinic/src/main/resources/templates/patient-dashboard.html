@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Patient Dashboard - Smart Clinic</title>
+    <link rel="stylesheet" th:href="@{/css/patient-dashboard.css}">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            🏥 Smart Clinic
+        </div>
+
+        <ul>
+            <li class="active">🏠 Dashboard</li>
+            <li>📅 Appointments</li>
+            <li>💊 Prescriptions</li>
+            <li>📄 Medical Records</li>
+            <li>👤 Profile</li>
+            <li>⚙ Settings</li>
+        </ul>
+
+    </aside>
+
+
+    <!-- Main Area -->
+    <main class="main-content">
+
+        <header>
+
+            <div>
+                <h2>Welcome, Patient</h2>
+                <p>Your health information at one place</p>
+            </div>
+
+            <button class="logout">
+                Logout
+            </button>
+
+        </header>
+
+
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>📅 Appointments</h3>
+                <p>2 Upcoming</p>
+            </div>
+
+
+            <div class="card">
+                <h3>💊 Prescriptions</h3>
+                <p>5 Available</p>
+            </div>
+
+
+            <div class="card">
+                <h3>📄 Medical Records</h3>
+                <p>View History</p>
+            </div>
+
+
+            <div class="card">
+                <h3>👤 Profile</h3>
+                <p>Update Details</p>
+            </div>
+
+        </section>
+
+
+
+        <!-- Appointment Table -->
+
+        <div class="panel">
+
+            <h3>Upcoming Appointments</h3>
+
+            <table>
+
+                <tr>
+                    <th>Doctor</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>Dr. Kumar</td>
+                    <td>30 July 2026</td>
+                    <td class="status">Confirmed</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+
+    </main>
+
+</div>
+<span id="patientName">
+    Patient
+</span>
+
+
+
+</body>
+</html>

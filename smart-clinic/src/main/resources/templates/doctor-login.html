@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Doctor Login - Smart Clinic</title>
+    <link rel="stylesheet" th:href="@{/css/doctor.css}">
+</head>
+
+<body>
+
+<div class="doctor-login-container">
+
+    <div class="doctor-login-card">
+
+        <div class="doctor-logo">
+            <span>👨‍⚕️</span>
+            <h1>Smart Clinic</h1>
+            <p>Doctor Portal</p>
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Email</label>
+
+            <input
+                    id="email"
+                    type="email"
+                    placeholder="Enter doctor email">
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Password</label>
+
+            <input
+                    id="password"
+                    type="password"
+                    placeholder="Enter password">
+
+        </div>
+
+
+        <button onclick="doctorLogin()">
+            Login
+        </button>
+
+
+        <div class="links">
+            <a href="#">Forgot Password?</a>
+        </div>
+
+
+    </div>
+
+</div>
+
+
+<script th:src="@{/js/doctor.js}"></script>
+
+</body>
+</html>

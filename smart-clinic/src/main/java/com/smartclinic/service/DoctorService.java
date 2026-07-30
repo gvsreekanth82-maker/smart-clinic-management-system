@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 public interface DoctorService {
+    List<Doctor> searchByName(String name);
 
     List<String> getAvailableSlots(Long doctorId, LocalDate date);
 

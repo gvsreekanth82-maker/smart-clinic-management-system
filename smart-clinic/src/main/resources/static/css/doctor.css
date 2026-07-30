@@ -1,0 +1,182 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+
+body {
+
+    height:100vh;
+
+    background:
+    linear-gradient(
+        135deg,
+        #e8f5e9,
+        #ffffff
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+.doctor-login-container {
+
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+
+}
+
+
+.doctor-login-card {
+
+    width:390px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,.12);
+
+}
+
+
+
+.doctor-logo {
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+
+.doctor-logo span {
+
+    font-size:50px;
+
+}
+
+
+.doctor-logo h1 {
+
+    color:#2e7d32;
+
+    margin-top:10px;
+
+}
+
+
+.doctor-logo p {
+
+    color:#777;
+
+    margin-top:5px;
+
+}
+
+
+
+.input-group {
+
+    margin-bottom:20px;
+
+}
+
+
+
+.input-group label {
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#444;
+
+}
+
+
+
+.input-group input {
+
+    width:100%;
+
+    padding:13px;
+
+    border-radius:10px;
+
+    border:1px solid #ddd;
+
+    font-size:15px;
+
+}
+
+
+
+.input-group input:focus {
+
+    outline:none;
+
+    border-color:#2e7d32;
+
+}
+
+
+
+button {
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2e7d32;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+}
+
+
+
+button:hover {
+
+    background:#1b5e20;
+
+}
+
+
+
+.links {
+
+    text-align:center;
+
+    margin-top:20px;
+
+}
+
+
+.links a {
+
+    color:#2e7d32;
+
+    text-decoration:none;
+
+}

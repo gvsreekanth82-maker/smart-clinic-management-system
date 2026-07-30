@@ -1,11 +1,10 @@
 package com.smartclinic.entity;
 
 import jakarta.persistence.*;
-import jakarta.validation.constraints.NotBlank;
 import lombok.*;
 
 @Entity
-@Table(name = "prescription")
+@Table(name = "prescriptions")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -17,14 +16,23 @@ public class Prescription {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+
+    private String medicine;
+
+    private String dosage;
+
+    private String instructions;
+
+
+    @ManyToOne
+    private Doctor doctor;
+
+
+    @ManyToOne
+    private Patient patient;
+
+
     @OneToOne
-    @JoinColumn(name = "appointment_id")
     private Appointment appointment;
 
-    @NotBlank
-    @Column(columnDefinition = "TEXT")
-    private String medicines;
-
-    @Column(columnDefinition = "TEXT")
-    private String instructions;
 }

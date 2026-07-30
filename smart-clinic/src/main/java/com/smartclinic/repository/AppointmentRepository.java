@@ -10,9 +10,9 @@ import java.util.List;
 
 public interface AppointmentRepository extends JpaRepository<Appointment, Long> {
 
-    List<Appointment> findByDoctor(Doctor doctor);
 
-    List<Appointment> findByPatient(Patient patient);
+    List<Appointment> findByDoctorId(Long doctorId);
+
 
     List<Appointment> findByDoctorAndAppointmentTimeBetween(
             Doctor doctor,
@@ -20,4 +20,6 @@ public interface AppointmentRepository extends JpaRepository<Appointment, Long> 
             LocalDateTime end
     );
 
+
+    List<Appointment> findByPatient(Patient patient);
 }

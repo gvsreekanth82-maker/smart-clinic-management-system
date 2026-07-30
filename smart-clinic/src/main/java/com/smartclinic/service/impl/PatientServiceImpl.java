@@ -56,7 +56,7 @@ public class PatientServiceImpl
             return new LoginResponseDTO(
                     false,
                     "Invalid login",
-                    null);
+                    null,null);
 
         }
 
@@ -66,7 +66,7 @@ public class PatientServiceImpl
                 true,
                 "Login successful",
                 tokenService.generateToken(
-                        patient.getEmail()));
+                        patient.getEmail()),patient.getId());
 
     }
 

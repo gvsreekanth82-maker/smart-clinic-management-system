@@ -8,7 +8,6 @@ import lombok.*;
 import java.time.LocalDateTime;
 
 @Entity
-@Table(name = "appointment")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -20,11 +19,11 @@ public class Appointment {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @ManyToOne(fetch = FetchType.LAZY)
+    @ManyToOne
     @JoinColumn(name = "doctor_id")
     private Doctor doctor;
 
-    @ManyToOne(fetch = FetchType.LAZY)
+    @ManyToOne
     @JoinColumn(name = "patient_id")
     private Patient patient;
 
@@ -32,7 +31,7 @@ public class Appointment {
     @Future
     private LocalDateTime appointmentTime;
 
-    private String status;
-
     private String symptoms;
+
+    private String status;
 }

@@ -42,7 +42,7 @@ public class PrescriptionServiceImpl
 
                         .appointment(appointment)
 
-                        .medicines(
+                        .medicine(
                                 dto.getMedicines())
 
                         .instructions(

@@ -9,9 +9,5 @@ public interface AdminRepository extends JpaRepository<Admin, Long> {
 
     Optional<Admin> findByEmail(String email);
 
-    Optional<Admin> findByEmailAndPassword(
-            String email,
-            String password
-    );
-
+    Optional<Admin> findByEmailAndPassword(String email, String password);
 }

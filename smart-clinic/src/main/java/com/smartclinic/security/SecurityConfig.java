@@ -64,7 +64,7 @@ public class SecurityConfig {
 
                         .anyRequest()
 
-                        .authenticated()
+                        .permitAll()
 
                 )
 
